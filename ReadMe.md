@@ -25,7 +25,7 @@ A simple command-line expense tracker written in Python using object-oriented pr
 
 2. Run the script:
    ```bash
-   python3 expense_tracker.py
+   python3 Expense_tracker.py
    ```
 
 3. Choose an option from the interactive menu:
