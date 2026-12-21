@@ -15,7 +15,7 @@ A simple command-line expense tracker written in Python using object-oriented pr
 
 - Python 3.6+ (uses standard library only; no external dependencies)
 
-## Usage
+## Usage(LINUX ENVIRONMENT) 
 
 1. Clone or download the repository:
    ```bash
@@ -51,5 +51,4 @@ If `expenses.txt` does not exist when the program starts, it begins with an empt
 .
 ├── expense_tracker.py   # Main CLI application and ExpenseTracker class
 ├── expenses.txt         # Auto-generated data file (created on save)
-└── README.md
 ```
